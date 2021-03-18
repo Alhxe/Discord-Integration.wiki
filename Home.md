@@ -65,3 +65,4 @@ Here I add two examples:
 * [Creating an event](https://github.com/Alhxe/Discord-Integration/wiki/Creating-an-event)
 
 This all works with [JDA](https://github.com/DV8FromTheWorld/JDA).
+Remember to add DICore as a dependency on plugin.yml.
