@@ -61,7 +61,8 @@ We also have two other important utilities such as:
 
 Here I add two examples:
 
-Create a command
+[Create a command](https://github.com/Alhxe/Discord-Integration/wiki/Creating-a-command)
+
 Creating an event.
 
 This all works with [JDA](https://github.com/DV8FromTheWorld/JDA).
