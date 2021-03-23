@@ -11,4 +11,4 @@ and
 
 2. Allow command "diregister" on authme config file.
 ![](https://i.imgur.com/IlD39Xr.png)
-3. Edit lang.yml of dilogin `register_success: register_success: 'This account has been successfully linked with %discriminated_discord_name%. The password generated is %authme_password%.'`
+3. Edit lang.yml of dilogin `register_success: 'This account has been successfully linked with %discriminated_discord_name%. The password generated is %authme_password%.'`
