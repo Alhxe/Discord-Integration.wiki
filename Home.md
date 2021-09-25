@@ -44,17 +44,17 @@ Once we have all the dependencies ready, all we need to link the plugin with DIC
 
 ```java
 /**
-	 * Main Discord Integration Api. When this class is instantiated, the internal
-	 * controller of the core is obtained.
-	 * 
-	 * @param plugin      Plugin from where it is instantiated. The goal is the
-	 *                    logger.
-	 * @param classLoader Class loader.
-	 * @param configFile  True if plugin has config file in DICore folder.
-	 * @param langFile    True if plugin has lang file in DICore folder.
-	 * @throws NoApiException In case the internal controller of the core is not
-	 *                        instantiated, it will throw an error.
-	 */
+* Main Discord Integration Api. When this class is instantiated, the internal
+* controller of the core is obtained.
+* 
+* @param plugin      Plugin from where it is instantiated. The goal is the
+*                    logger.
+* @param classLoader Class loader.
+* @param configFile  True if plugin has config file in DICore folder.
+* @param langFile    True if plugin has lang file in DICore folder.
+* @throws NoApiException In case the internal controller of the core is not
+*                        instantiated, it will throw an error.
+*/
 DIApi api = new DIApi(plugin, classLoader, configFile, langFile);
 ```
 
