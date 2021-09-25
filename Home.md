@@ -43,10 +43,26 @@ You also need to have the spigot dependency.
 Once we have all the dependencies ready, all we need to link the plugin with DICore is to instantiate the object.
 
 ```java
-DIApi api = new DIApi(plugin);
+/**
+	 * Main Discord Integration Api. When this class is instantiated, the internal
+	 * controller of the core is obtained.
+	 * 
+	 * @param plugin      Plugin from where it is instantiated. The goal is the
+	 *                    logger.
+	 * @param classLoader Class loader.
+	 * @param configFile  True if plugin has config file in DICore folder.
+	 * @param langFile    True if plugin has lang file in DICore folder.
+	 * @throws NoApiException In case the internal controller of the core is not
+	 *                        instantiated, it will throw an error.
+	 */
+DIApi api = new DIApi(plugin, classLoader, configFile, langFile);
 ```
 
-The plugin is the object that we get with Spigot's getPlugin().
+Example of DIApi constructor:
+
+```java
+DIApi api = new DIApi(plugin, this.getClassLoader(), true, true);
+```
 
 
 * `api.getInternalController()` allows us to access the controller of our plugin, having access to the configuration file (config.yml) and language (lang.yml).
