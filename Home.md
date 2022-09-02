@@ -74,7 +74,7 @@ We also have two other important utilities such as:
 * `api.registerDiscordCommand(command)` which allows adding discord commands to the bot.
 * `api.registerDiscordEvent(api)` that allows adding events to the bot.
 
-**It is mandatory for it to work well that a config.yml and lang.yml file is added to the project!!**
+**It is mandatory for it to work well that a config.yml and lang.yml file is added to the resource folder!!**
 
 Here I add two examples:
 
